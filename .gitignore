@@ -1,0 +1,42 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+
+# Backend
+backend/venv/
+backend/env/
+backend/__pycache__/
+*/__pycache__/
+*.py[cod]
+*$py.class
+backend/media/
+backend/staticfiles/
+backend/db.sqlite3
+backend/.env
+
+# Local configuration, runtime output, and test data
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite3
+*.pem
+*.pfx
+*.key
+/backend/create_test_users.py
+/backend/bundle_audit_logs.json
+/backend/bundle_audit_summary.md
+/backend/pip_err.txt
+/backend/test_result_page*.pdf
+/tmp_cleanup.js
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
